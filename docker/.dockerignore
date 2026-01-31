@@ -1,0 +1,58 @@
+# =========================
+# Node.js
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# OS / Editor files
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# =========================
+# Docker
+# =========================
+**/node_modules
+docker/*.tar
+*.tar
+
+# =========================
+# Kubernetes / Helm
+# =========================
+*.tgz            # Helm packaged charts
+charts/          # Helm dependency directory
+helm/**/charts/
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# Terraform (future-proof)
+# =========================
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+
+# =========================
+# Minikube / local k8s
+# =========================
+.minikube/
+
